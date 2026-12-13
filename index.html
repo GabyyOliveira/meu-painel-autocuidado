@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Meu Painel de Autocuidado</title>
+<meta name="claude:search" content="Aplicativo pessoal de autocuidado para celular, com painel de blocos personalizável, checklist diário por categoria, copo de água animado, calendário colorido pelo progresso, lista de compras com reposição, peso, IMC e fotos de evolução. A pessoa marca hábitos, edita a rotina e consulta dias anteriores. Visual claro e minimalista com rosa e lilás, tipografia Inter. Também conhecido como habit tracker, rastreador de hábitos ou planner de rotina.">
+<meta name="theme-color" content="#FBF0F8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Autocuidado">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="preload" href="fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body class="locked">
+<main id="view" tabindex="-1"><div class="splash"><img src="icons/icon-192.png" alt="Carregando"></div></main>
+
+<aside class="sidebar" aria-label="Menu">
+  <a class="brand" href="#inicio"><img src="icons/icon-192.png" alt="" width="40" height="40"><span><b>Meu Painel</b><small>de Autocuidado</small></span></a>
+  <nav class="side-nav">
+    <a href="#inicio" data-route="inicio"><span class="ti" data-icon="grid"></span>Painel</a>
+    <a href="#rotina" data-route="rotina"><span class="ti" data-icon="list"></span>Rotina</a>
+    <a href="#minha-rotina" data-route="minha-rotina"><span class="ti" data-icon="pencil"></span>Minha rotina</a>
+    <a href="#calendario" data-route="calendario"><span class="ti" data-icon="calendar"></span>Calendário</a>
+    <a href="#treinos" data-route="treinos"><span class="ti" data-icon="bolt"></span>Treinos</a>
+    <a href="#dieta" data-route="dieta"><span class="ti" data-icon="bowl"></span>Dieta</a>
+    <a href="#compras" data-route="compras"><span class="ti" data-icon="cart"></span>Compras</a>
+    <a href="#corpo" data-route="corpo"><span class="ti" data-icon="body"></span>Corpo e fotos</a>
+  </nav>
+  <a class="side-foot" href="#ajustes" data-route="ajustes"><span class="ti" data-icon="gear"></span><span id="who">Ajustes</span></a>
+</aside>
+
+<nav class="tabbar" aria-label="Navegação principal">
+  <a href="#inicio" data-route="inicio"><span class="ti" data-icon="home"></span>Início</a>
+  <a href="#rotina" data-route="rotina"><span class="ti" data-icon="list"></span>Rotina</a>
+  <a href="#compras" data-route="compras"><span class="ti" data-icon="cart"></span>Compras</a>
+  <a href="#calendario" data-route="calendario"><span class="ti" data-icon="calendar"></span>Evolução</a>
+  <a href="#mais" data-route="mais"><span class="ti" data-icon="more"></span>Mais</a>
+</nav>
+
+<div class="sheet-wrap" id="sheet" hidden>
+  <div class="sheet-backdrop" data-close></div>
+  <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title"></section>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

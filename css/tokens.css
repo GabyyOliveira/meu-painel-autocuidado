@@ -1,0 +1,37 @@
+/* Fonte Inter, servida pelo próprio app (funciona offline) */
+@font-face{font-family:Inter;src:url(../fonts/inter-300.woff2) format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:Inter;src:url(../fonts/inter-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(../fonts/inter-500.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Inter;src:url(../fonts/inter-600.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Inter;src:url(../fonts/inter-700.woff2) format('woff2');font-weight:700;font-display:swap}
+
+/* Paleta: superfície calma, rosa como pulso, Inter como voz */
+:root{
+  color-scheme:light;
+  --surface:#F2F2F2;
+  --card:#FFFFFF;
+  --ink:#1C1E1F;
+  --ink-2:#5F6264;
+  --ink-3:#9A9C9E;
+  --line:#E7E7E9;
+  --lilac:#D6AAFF;
+  --light:#FEEAFF;
+  --pink:#FF3C75;
+  --pink-soft:#FFE3EB;
+  --aura:linear-gradient(135deg,#FF3C75 0%,#E94A9E 50%,#B05CF0 100%);
+  --page:radial-gradient(1100px 520px at 105% -8%,#FFDDEB 0%,rgba(255,221,235,0) 62%),radial-gradient(900px 600px at -15% 35%,#EEDFFF 0%,rgba(238,223,255,0) 58%),radial-gradient(800px 500px at 60% 115%,#FFE6F0 0%,rgba(255,230,240,0) 60%),#F5F2F6;
+  --hero:linear-gradient(135deg,#FFE0EB 0%,#F8E4FF 52%,#E6D7FF 100%);
+  --soft:linear-gradient(160deg,#FFFFFF 0%,#FFF6FA 100%);
+  --lilac-grad:linear-gradient(150deg,#E7CCFF 0%,#D6AAFF 100%);
+  --water:linear-gradient(180deg,#9FD8FF 0%,#7AA8FF 55%,#A98BFF 100%);
+  --lv0:#ECE8EE;--lv1:#F1DEFF;--lv2:#D6AAFF;--lv3:#FF8DB0;
+
+  --r-lg:24px;
+  --r-md:18px;
+  --r-sm:12px;
+  --shadow:0 1px 2px rgba(28,30,31,.04),0 10px 30px rgba(28,30,31,.06);
+  --font:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --nav-h:68px;
+  --safe-b:env(safe-area-inset-bottom,0px);
+  --safe-t:env(safe-area-inset-top,0px);
+}
